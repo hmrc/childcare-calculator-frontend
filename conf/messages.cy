@@ -304,7 +304,7 @@ doYouGetAnyBenefits.CarersCredit = Credyd Gofalwyr
 doYouGetAnyBenefits.NoneOfThese = Na, nid wyf yn cael unrhyw un o’r budd-daliadau hyn
 doYouGetAnyBenefits.or = neu
 doYouGetAnyBenefits.checkYourAnswersLabel = A ydych yn cael unrhyw un o’r budd-daliadau hyn?
-doYouGetAnyBenefits.error.select = Dewiswch a ydych yn cael unrhyw un o’r budd-daliadau hyn
+doYouGetAnyBenefits.error.select = Dewiswch naill ai’r budd-dal neu’r budd-daliadau rydych yn eu cael, neu dewiswch nad ydych yn cael unrhyw un o’r budd-daliadau hyn
 
 doesYourPartnerGetAnyBenefits.title = A yw’ch partner yn cael unrhyw un o’r budd-daliadau hyn?
 doesYourPartnerGetAnyBenefits.heading = A yw’ch partner yn cael unrhyw un o’r budd-daliadau hyn?
@@ -318,7 +318,7 @@ doesYourPartnerGetAnyBenefits.CarersCredit = Credyd Gofalwyr
 doesYourPartnerGetAnyBenefits.NoneOfThese = Na, nid yw fy mhartner yn cael unrhyw un o’r budd-daliadau hyn
 doesYourPartnerGetAnyBenefits.or = neu
 doesYourPartnerGetAnyBenefits.checkYourAnswersLabel = A yw’ch partner yn cael unrhyw un o’r budd-daliadau hyn?
-doesYourPartnerGetAnyBenefits.error.select = Dewiswch a yw’ch partner yn cael unrhyw un o’r budd-daliadau hyn
+doesYourPartnerGetAnyBenefits.error.select = Dewiswch naill ai’r budd-dal neu’r budd-daliadau mae eich partner yn eu cael, neu dewiswch nad ydynt yn cael unrhyw un o’r budd-daliadau hyn
 
 yourPartnersAge.title=Beth yw oedran eich partner?
 yourPartnersAge.heading=Beth yw oedran eich partner?

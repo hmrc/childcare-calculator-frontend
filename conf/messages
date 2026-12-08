@@ -320,7 +320,7 @@ doYouGetAnyBenefits.CarersCredit = Carer’s Credit
 doYouGetAnyBenefits.NoneOfThese = No, I do not get any of these benefits
 doYouGetAnyBenefits.or = or
 doYouGetAnyBenefits.checkYourAnswersLabel = Do you get any of these benefits?
-doYouGetAnyBenefits.error.select = Select if you get any of these benefits
+doYouGetAnyBenefits.error.select = Either select the benefit/s you receive or select that you do not receive any of these benefits
 
 doesYourPartnerGetAnyBenefits.title = Does your partner get any of these benefits?
 doesYourPartnerGetAnyBenefits.heading = Does your partner get any of these benefits?
@@ -334,7 +334,7 @@ doesYourPartnerGetAnyBenefits.CarersCredit = Carer’s Credit
 doesYourPartnerGetAnyBenefits.NoneOfThese = No, my partner does not get any of these benefits
 doesYourPartnerGetAnyBenefits.or = or
 doesYourPartnerGetAnyBenefits.checkYourAnswersLabel = Does your partner get any of these benefits?
-doesYourPartnerGetAnyBenefits.error.select = Select if your partner gets any of these benefits
+doesYourPartnerGetAnyBenefits.error.select = Either select the benefit/s your partner receives or select that they do not receive any of these benefits
 
 yourPartnersAge.title = What’s your partner’s age?
 yourPartnersAge.heading = What’s your partner’s age?
