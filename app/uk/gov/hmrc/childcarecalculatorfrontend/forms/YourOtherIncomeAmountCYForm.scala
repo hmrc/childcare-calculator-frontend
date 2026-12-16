@@ -30,9 +30,10 @@ class YourOtherIncomeAmountCYForm @Inject() (appConfig: FrontendAppConfig) exten
 
   private def yourOtherIncomeAmountCYFormatter(
       missingErrorKey: String,
-      invalidValueErrorKey: String
+      invalidValueErrorKey: String,
+      moreThanTwoDecimalErrorKey: String
   ): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey, invalidValueErrorKey).withRange(
+    DecimalFormatter(missingErrorKey, invalidValueErrorKey, moreThanTwoDecimalErrorKey).withRange(
       minValue = appConfig.minIncome,
       maxValue = appConfig.maxIncome,
       tooLowErrorKey = invalidValueErrorKey,
@@ -41,8 +42,15 @@ class YourOtherIncomeAmountCYForm @Inject() (appConfig: FrontendAppConfig) exten
 
   def apply(
       missingErrorKey: String = parentOtherIncomeRequiredErrorKey,
-      invalidValueErrorKey: String = parentOtherIncomeInvalidErrorKey
+      invalidValueErrorKey: String = parentOtherIncomeInvalidErrorKey,
+      moreThanTwoDecimalErrorKey: String = parentOtherIncomeMoreThanTwoDecimalErrorKey
   ): Form[BigDecimal] =
-    Form(single("value" -> of(yourOtherIncomeAmountCYFormatter(missingErrorKey, invalidValueErrorKey))))
+    Form(
+      single(
+        "value" -> of(
+          yourOtherIncomeAmountCYFormatter(missingErrorKey, invalidValueErrorKey, moreThanTwoDecimalErrorKey)
+        )
+      )
+    )
 
 }

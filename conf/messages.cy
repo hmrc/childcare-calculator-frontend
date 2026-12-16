@@ -483,6 +483,8 @@ parentEmploymentIncomeCY.both.maxEarnings.error.invalid=Nodwch rifau rhwng 1 a 9
 parentEmploymentIncomeCY.hint= Dyma gyfanswm y cyflog o’ch holl swyddi, neu elw o hunangyflogaeth, cyn i dreth ac Yswiriant Gwladol gael eu didynnu. Dylech gynnwys unrhyw dâl mabwysiadu, tâl gofal newydd- enedigol, tâl mamolaeth statudol, tâl ar y cyd i rieni neu dâl salwch a gawsoch.
 parentEmploymentIncomeCY.checkYourAnswersLabel=parentEmploymentIncomeCY
 parentEmploymentIncomeCY.tax_year=Mae’r flwyddyn hon yn rhedeg o 6 Ebrill {0} i 5 Ebrill {1}.
+parentEmploymentIncomeCY.error.moreThanTwoDecimal = Nodwch faint y byddwch yn cael eich talu y flwyddyn hon mewn punnoedd a cheiniogau, er enghraifft £20,000.00
+
 
 partnerEmploymentIncomeCY.title=Faint y bydd eich partner yn cael ei dalu y flwyddyn hon?
 partnerEmploymentIncomeCY.heading=Faint y bydd eich partner yn cael ei dalu y flwyddyn hon?
@@ -494,6 +496,7 @@ partnerEmploymentIncomeCY.both.maxEarnings.error.invalid=Nodwch rifau rhwng 1 a 
 partnerEmploymentIncomeCY.hint=Dyma gyfanswm y cyflog o’ch holl swyddi, neu elw o hunangyflogaeth, cyn i dreth ac Yswiriant Gwladol gael eu didynnu. Dylech gynnwys unrhyw dâl mabwysiadu statudol, tâl mamolaeth statudol, gofal newydd-enedigol, tâl gofal newydd-enedigol statudol, tâl tadolaeth statudol, tâl statudol ar y cyd i rieni neu dâl salwch a gawsoch.
 partnerEmploymentIncomeCY.checkYourAnswersLabel=partnerEmploymentIncomeCY
 partnerEmploymentIncomeCY.tax_year=Mae’r flwyddyn hon yn rhedeg o 6 Ebrill {0} i 5 Ebrill {1}.
+partnerEmploymentIncomeCY.error.moreThanTwoDecimal = Nodwch faint y bydd eich partner yn cael ei dalu y flwyddyn hon mewn punnoedd a cheiniogau, er enghraifft £20,000.00
 
 employmentIncome.error.invalid=Nodwch rif rhwng 0 a 999999.99
 
@@ -598,12 +601,14 @@ youBenefitsIncomeCY.info=Eich incwm o fudd-daliadau
 youBenefitsIncomeCY.checkYourAnswersLabel=Faint y byddwch yn ei gael mewn budd-daliadau y flwyddyn hon?
 youBenefitsIncomeCY.error.invalid=Nodwch rifau rhwng 1 a 9999.99 am faint y byddwch yn ei gael mewn budd-daliadau y flwyddyn hon
 youBenefitsIncomeCY.error.required=Nodwch faint y byddwch yn ei gael mewn budd-daliadau y flwyddyn hon
+youBenefitsIncomeCY.error.moreThanTwoDecimal = Nodwch faint y byddwch yn ei gael y flwyddyn hon mewn budd-daliadau mewn punnoedd a cheiniogau, er enghraifft £1,000.00
 
 howMuchYouPayPension.title=Faint ydych yn ei dalu i mewn i’ch pensiwn bob mis?
 howMuchYouPayPension.heading=Faint ydych chi’n ei dalu i mewn i’ch pensiwn y mis mewn punnoedd?
 howMuchYouPayPension.checkYourAnswersLabel=Faint ydych yn ei dalu i mewn i’ch pensiwn bob mis?
 howMuchYouPayPension.error.invalid=Nodwch rifau rhwng 1 a 9999.99 am faint rydych yn ei dalu i mewn i’ch pensiwn bob mis
 howMuchYouPayPension.error.required=Nodwch faint rydych yn ei dalu i mewn i’ch pensiwn bob mis
+howMuchYouPayPension.error.moreThanTwoDecimal = Nodwch faint y byddwch yn ei dalu i’ch pensiwn bob mis mewn punnoedd a cheiniogau, er enghraifft £100.00
 
 howMuchPartnerPayPension.title=Faint mae’ch partner yn ei dalu i mewn i’w bensiwn bob mis?
 howMuchPartnerPayPension.heading=Faint mae’ch partner yn ei dalu i mewn i’w bensiwn bob mis?
@@ -611,6 +616,7 @@ howMuchPartnerPayPension.info=Pensiwn partner
 howMuchPartnerPayPension.checkYourAnswersLabel=Faint mae’ch partner yn ei dalu i mewn i’w bensiwn bob mis?
 howMuchPartnerPayPension.error.required=Nodwch faint mae’ch partner yn ei dalu i mewn i’w bensiwn bob mis
 howMuchPartnerPayPension.error.invalid=Nodwch rifau rhwng 1 a 9999.99 am faint mae’ch partner yn ei dalu i mewn i’w bensiwn bob mis
+howMuchPartnerPayPension.error.moreThanTwoDecimal = Nodwch faint y bydd eich partner yn ei dalu i’w bensiwn bob mis mewn punnoedd a cheiniogau, er enghraifft £100.00
 
 howMuchBothPayPension.title=Faint ydych chi a’ch partner yn ei dalu i mewn i’ch pensiynau bob mis?
 howMuchBothPayPension.heading=Faint ydych chi a’ch partner yn ei dalu i mewn i’ch pensiynau bob mis?
@@ -628,6 +634,8 @@ benefitsIncomeCY.checkYourAnswersLabel=Faint y byddwch chi a’ch partner yn ei 
 
 partnerBenefitsIncome.error.required=Nodwch faint y bydd eich partner yn ei gael mewn budd-daliadau y flwyddyn hon
 partnerBenefitsIncome.error.invalid=Nodwch rifau rhwng 1 a 9999.99 am faint y bydd eich partner yn ei gael mewn budd-daliadau y flwyddyn hon
+partnerBenefitsIncome.error.moreThanTwoDecimal = Nodwch faint y bydd eich partner yn ei gael y flwyddyn hon mewn budd-daliadau mewn punnoedd a cheiniogau, er enghraifft £1,000.00
+parentBenefitsIncome.error.moreThanTwoDecimal = Nodwch faint y byddwch yn ei gael y flwyddyn hon mewn budd-daliadau mewn punnoedd a cheiniogau, er enghraifft £1,000.00
 
 parentBenefitsIncome.error.required=Nodwch faint y byddwch yn ei gael mewn budd-daliadau y flwyddyn hon
 parentBenefitsIncome.error.invalid=Nodwch rifau rhwng 1 a 9999.99 am faint y byddwch yn ei gael mewn budd-daliadau y flwyddyn hon
@@ -645,9 +653,12 @@ yourOtherIncomeAmountCY.checkYourAnswersLabel=Faint y bydd eich incwm arall y fl
 
 parentOtherIncome.error.required=Nodwch faint y bydd eich incwm arall y flwyddyn hon
 parentOtherIncome.error.invalid=Nodwch rifau rhwng 1 a 99999.99 am faint fydd eich incwm arall y flwyddyn hon
+parentOtherIncome.error.moreThanTwoDecimal = Nodwch faint y bydd eich incwm arall y flwyddyn hon mewn punnoedd a cheiniogau, er enghraifft £10,000.00
+
 
 partnerOtherIncome.error.required=Nodwch faint y bydd incwm arall eich partner y flwyddyn hon
 partnerOtherIncome.error.invalid=Nodwch rifau rhwng 1 a 99999.99 am faint y bydd incwm arall eich partner y flwyddyn hon
+partnerOtherIncome.error.moreThanTwoDecimal = Nodwch faint y bydd incwm arall eich partner y flwyddyn hon mewn punnoedd a cheiniogau, er enghraifft £10,000.00
 
 partnerOtherIncomeAmountCY.title=Faint y bydd incwm arall eich partner y flwyddyn hon?
 partnerOtherIncomeAmountCY.heading=Faint y bydd incwm arall eich partner y flwyddyn hon?
@@ -795,6 +806,7 @@ expectedChildcareCosts.info.notYet=Gan nad oes gennych gostau, ond eich bod chi 
 expectedChildcareCosts.checkYourAnswersLabel=Beth yw eich costau gofal plant disgwyliedig?
 expectedChildcareCosts.error.notCompleted=Nodwch eich costau gofal plant {0} ar gyfer {1}
 expectedChildcareCosts.error.invalid=Mae’n rhaid i’ch costau gofal plant {0} disgwyliedig ar gyfer {1} fod yn rhif rhwng 1 a 9999.99
+expectedChildcareCosts.error.moreThanTwoDecimal = Mae’n rhaid i’ch costau gofal plant wythnosol disgwyliedig ar gyfer {0} gynnwys punnoedd a cheiniogau yn unig, er enghraifft £100.00
 
 
 statutoryPayType.maternity=Mamolaeth

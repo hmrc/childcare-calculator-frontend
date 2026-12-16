@@ -28,11 +28,19 @@ object BenefitsIncomeCYForm extends FormErrorHelper {
   def apply(): Form[BenefitsIncomeCY] = Form(
     mapping(
       "parentBenefitsIncome" ->
-        decimal("parentBenefitsIncome.error.required", parentIncomeInvalidKey)
+        decimal(
+          "parentBenefitsIncome.error.required",
+          parentIncomeInvalidKey,
+          "parentBenefitsIncome.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](1, parentIncomeInvalidKey))
           .verifying(maximumValue[BigDecimal](9999.99, parentIncomeInvalidKey)),
       "partnerBenefitsIncome" ->
-        decimal("partnerBenefitsIncome.error.required", partnerIncomeInvalidKey)
+        decimal(
+          "partnerBenefitsIncome.error.required",
+          partnerIncomeInvalidKey,
+          "partnerBenefitsIncome.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](1, partnerIncomeInvalidKey))
           .verifying(maximumValue[BigDecimal](9999.99, partnerIncomeInvalidKey))
     )(BenefitsIncomeCY.apply)(x => Some(Tuple.fromProductTyped(x)))

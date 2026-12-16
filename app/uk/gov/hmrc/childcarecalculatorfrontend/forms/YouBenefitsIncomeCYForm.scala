@@ -26,15 +26,24 @@ object YouBenefitsIncomeCYForm extends FormErrorHelper {
 
   private def youBenefitsIncomeCYFormatter(
       missingErrorKey: String,
-      invalidValueErrorKey: String
+      invalidValueErrorKey: String,
+      moreThanTwoDecimalErrorKey: String
   ): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey = missingErrorKey, invalidValueErrorKey = invalidValueErrorKey)
+    DecimalFormatter(
+      missingErrorKey = missingErrorKey,
+      invalidValueErrorKey = invalidValueErrorKey,
+      moreThanTwoDecimalErrorKey
+    )
 
   def apply(): Form[BigDecimal] =
     Form(
       single(
         "value" -> of(
-          youBenefitsIncomeCYFormatter(youBenefitsIncomeCYRequiredErrorKey, youBenefitsIncomeCYInvalidErrorKey)
+          youBenefitsIncomeCYFormatter(
+            youBenefitsIncomeCYRequiredErrorKey,
+            youBenefitsIncomeCYInvalidErrorKey,
+            youBenefitsIncomeCYMoreThanTwoDecimalErrorKey
+          )
         )
           .verifying(maximumValue[BigDecimal](9999.99, youBenefitsIncomeCYInvalidErrorKey))
           .verifying(minimumValue[BigDecimal](1, youBenefitsIncomeCYInvalidErrorKey))

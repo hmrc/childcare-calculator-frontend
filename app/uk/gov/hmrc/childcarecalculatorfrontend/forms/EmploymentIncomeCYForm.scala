@@ -33,11 +33,19 @@ class EmploymentIncomeCYForm @Inject() (appConfig: FrontendAppConfig) extends Fo
   def apply(): Form[EmploymentIncomeCY] = Form(
     mapping(
       "parentEmploymentIncomeCY" ->
-        decimal("parentEmploymentIncomeCY.error.blank", parentEmploymentIncomeBlankErrorKey)
+        decimal(
+          "parentEmploymentIncomeCY.error.blank",
+          parentEmploymentIncomeInvalidErrorKey,
+          "parentEmploymentIncomeCY.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](minValue, parentEmploymentIncomeInvalidErrorKey))
           .verifying(maximumValue[BigDecimal](maxValue, parentEmploymentIncomeInvalidErrorKey)),
       "partnerEmploymentIncomeCY" ->
-        decimal("partnerEmploymentIncomeCY.error.blank", partnerEmploymentIncomeBlankErrorKey)
+        decimal(
+          "partnerEmploymentIncomeCY.error.blank",
+          partnerEmploymentIncomeInvalidErrorKey,
+          "partnerEmploymentIncomeCY.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](minValue, partnerEmploymentIncomeInvalidErrorKey))
           .verifying(maximumValue[BigDecimal](maxValue, partnerEmploymentIncomeInvalidErrorKey))
     )(EmploymentIncomeCY.apply)(x => Some(Tuple.fromProductTyped(x)))

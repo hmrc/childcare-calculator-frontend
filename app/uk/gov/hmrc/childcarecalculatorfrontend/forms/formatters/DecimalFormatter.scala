@@ -22,11 +22,16 @@ import uk.gov.hmrc.childcarecalculatorfrontend.utils.FormHelpers.removeSpacesOrC
 
 import scala.util.control.Exception.nonFatalCatch
 
-case class DecimalFormatter(missingErrorKey: String, invalidValueErrorKey: String, args: Any*)
-    extends Formatter[BigDecimal] {
+case class DecimalFormatter(
+    missingErrorKey: String,
+    invalidValueErrorKey: String,
+    moreThanTwoDecimalErrorKey: String,
+    args: Any*
+) extends Formatter[BigDecimal] {
 
-  private val baseFormatter = StringFormatter(missingErrorKey, args*)
-  private val decimalRegex  = """\d+(\.\d{1,2})?"""
+  private val baseFormatter      = StringFormatter(missingErrorKey, args*)
+  private val decimalRegex       = """\d+(\.\d+)?"""
+  private val decimalPlacesRegex = """\d+(\.\d{1,2})?"""
 
   override def bind(key: String, data: Map[String, String]): Either[Seq[FormError], BigDecimal] =
 
@@ -36,6 +41,8 @@ case class DecimalFormatter(missingErrorKey: String, invalidValueErrorKey: Strin
       .flatMap {
         case s if !s.matches(decimalRegex) =>
           Left(Seq(FormError(key, invalidValueErrorKey, args)))
+        case s if !s.matches(decimalPlacesRegex) =>
+          Left(Seq(FormError(key, moreThanTwoDecimalErrorKey, args)))
         case s =>
           nonFatalCatch
             .either(BigDecimal(s))

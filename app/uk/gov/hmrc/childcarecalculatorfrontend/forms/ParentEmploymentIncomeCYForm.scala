@@ -26,15 +26,16 @@ import uk.gov.hmrc.childcarecalculatorfrontend.utils.ChildcareConstants.*
 @Singleton
 class ParentEmploymentIncomeCYForm @Inject() (appConfig: FrontendAppConfig) extends IncomeFormatter {
 
-  val minValue: Double             = appConfig.minEmploymentIncome
-  val maxValue: Double             = appConfig.maxEmploymentIncome
-  val missingErrorKey: String      = parentEmploymentIncomeBlankErrorKey
-  val invalidValueErrorKey: String = parentEmploymentIncomeInvalidErrorKey
+  val minValue: Double                   = appConfig.minEmploymentIncome
+  val maxValue: Double                   = appConfig.maxEmploymentIncome
+  val missingErrorKey: String            = parentEmploymentIncomeBlankErrorKey
+  val invalidValueErrorKey: String       = parentEmploymentIncomeInvalidErrorKey
+  val moreThanTwoDecimalErrorKey: String = parentEmploymentIncomeMoreThanTwoDecimalErrorKey
 
   def apply(): Form[BigDecimal] =
     Form(
       single(
-        "value" -> of(formatter(missingErrorKey, invalidValueErrorKey))
+        "value" -> of(formatter(missingErrorKey, invalidValueErrorKey, moreThanTwoDecimalErrorKey))
           .verifying(minimumValue[BigDecimal](minValue, invalidValueErrorKey))
           .verifying(maximumValue[BigDecimal](maxValue, invalidValueErrorKey))
       )

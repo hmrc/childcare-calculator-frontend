@@ -26,7 +26,7 @@ class MappingsSpec extends PlaySpec with Mappings {
 
     val testForm: Form[BigDecimal] =
       Form(
-        "value" -> decimal("error.required", "error.invalid")
+        "value" -> decimal("error.required", "error.invalid", "error.moreThanTwoDecimal")
       )
 
     "bind a valid integer" in {
@@ -52,6 +52,10 @@ class MappingsSpec extends PlaySpec with Mappings {
     "unbind a valid value" in {
       val result = testForm.fill(123)
       result.apply("value").value.value mustEqual "123"
+    }
+    "not bind more than 2 decimal value" in {
+      val result = testForm.bind(Map("value" -> "10.0000"))
+      result.errors must contain(FormError("value", "error.moreThanTwoDecimal"))
     }
   }
 

@@ -28,7 +28,11 @@ object HowMuchPartnerPayPensionForm extends FormErrorHelper {
       missingErrorKey: String,
       invalidValueErrorKey: String
   ): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey = missingErrorKey, invalidValueErrorKey = invalidValueErrorKey)
+    DecimalFormatter(
+      missingErrorKey = missingErrorKey,
+      invalidValueErrorKey = invalidValueErrorKey,
+      "howMuchPartnerPayPension.error.moreThanTwoDecimal"
+    )
 
   def apply(): Form[BigDecimal] =
     Form(

@@ -88,8 +88,13 @@ trait Mappings {
         Invalid(errorKey, errorArgs*)
     }
 
-  protected def decimal(requiredKey: String, invalidKey: String, args: Any*): FieldMapping[BigDecimal] =
-    of(DecimalFormatter(requiredKey, invalidKey, args*))
+  protected def decimal(
+      requiredKey: String,
+      invalidKey: String,
+      moreThanTwoDecimal: String,
+      args: Any*
+  ): FieldMapping[BigDecimal] =
+    of(DecimalFormatter(requiredKey, invalidKey, moreThanTwoDecimal, args*))
 
   protected def string(requiredKey: String, args: Any*): FieldMapping[String] =
     of(StringFormatter(requiredKey, args*))

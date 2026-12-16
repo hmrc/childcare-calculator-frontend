@@ -28,7 +28,11 @@ object PartnerBenefitsIncomeCYForm extends FormErrorHelper {
       missingErrorKey: String,
       invalidValueErrorKey: String
   ): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey = missingErrorKey, invalidValueErrorKey = invalidValueErrorKey)
+    DecimalFormatter(
+      missingErrorKey = missingErrorKey,
+      invalidValueErrorKey = invalidValueErrorKey,
+      "partnerBenefitsIncome.error.moreThanTwoDecimal"
+    )
 
   def apply(
       missingErrorKey: String = partnerBenefitsIncomeCYRequiredErrorKey,

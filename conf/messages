@@ -501,6 +501,7 @@ parentEmploymentIncomeCY.both.maxEarnings.error.invalid = Enter numbers from 1 t
 parentEmploymentIncomeCY.hint= This is the total pay from all your jobs, or profit from self-employment, before tax and National Insurance is taken off. Include any statutory adoption, maternity, neonatal care, paternity, shared parental, or sick pay you’ve had.
 parentEmploymentIncomeCY.checkYourAnswersLabel = parentEmploymentIncomeCY
 parentEmploymentIncomeCY.tax_year = This year is 6 April {0} to 5 April {1}.
+parentEmploymentIncomeCY.error.moreThanTwoDecimal = Enter how much you will get paid this year in pounds and pence for example £20,000.00
 
 partnerEmploymentIncomeCY.title = How much will your partner get paid this year?
 partnerEmploymentIncomeCY.heading = How much will your partner get paid this year?
@@ -512,6 +513,7 @@ partnerEmploymentIncomeCY.both.maxEarnings.error.invalid = Enter numbers from 1 
 partnerEmploymentIncomeCY.hint= This is the total pay from all their jobs, or profit from self‑employment, before tax and National Insurance is taken off. Include any statutory maternity, neonatal care, paternity, adoption, shared parental or sick pay they’ve had.
 partnerEmploymentIncomeCY.checkYourAnswersLabel = partnerEmploymentIncomeCY
 partnerEmploymentIncomeCY.tax_year = This year is 6 April {0} to 5 April {1}.
+partnerEmploymentIncomeCY.error.moreThanTwoDecimal = Enter how much your partner will get paid this year in pounds and pence for example £20,000.00
 
 employmentIncome.error.invalid = Enter a number between 0 and 999999.99
 
@@ -619,12 +621,14 @@ youBenefitsIncomeCY.info = Your benefits income
 youBenefitsIncomeCY.checkYourAnswersLabel = How much will you get in benefits this year?
 youBenefitsIncomeCY.error.invalid = Enter numbers from 1 to 9999.99 for how much you will get in benefits this year
 youBenefitsIncomeCY.error.required = Enter how much you will get in benefits this year
+youBenefitsIncomeCY.error.moreThanTwoDecimal = Enter how much you will get in benefits this year in pounds and pence for example £1,000.00
 
 howMuchYouPayPension.title = How much do you pay into your pension a month?
 howMuchYouPayPension.heading = How much do you pay into your pension a month in pounds?
 howMuchYouPayPension.checkYourAnswersLabel = How much do you pay into your pension a month?
 howMuchYouPayPension.error.invalid = Enter numbers between 1 and 9999.99 for how much you pay into your pension a month
 howMuchYouPayPension.error.required = Enter how much you pay into your pension a month
+howMuchYouPayPension.error.moreThanTwoDecimal = Enter how much you pay into your pension each month in pounds and pence for example £100.00
 
 howMuchPartnerPayPension.title = How much does your partner pay into their pension a month?
 howMuchPartnerPayPension.heading = How much does your partner pay into their pension a month?
@@ -632,6 +636,7 @@ howMuchPartnerPayPension.info = Partner’s pension
 howMuchPartnerPayPension.checkYourAnswersLabel = How much does your partner pay into their pension a month?
 howMuchPartnerPayPension.error.required = Enter how much your partner pays into their pension a month
 howMuchPartnerPayPension.error.invalid = Enter numbers between 1 and 9999.99 for how much your partner pays into their pension a month
+howMuchPartnerPayPension.error.moreThanTwoDecimal = Enter how much your partner pays into their pension each month in pounds and pence for example £100.00
 
 howMuchBothPayPension.title = How much do you and your partner pay into your pensions a month?
 howMuchBothPayPension.heading = How much do you and your partner pay into your pensions a month?
@@ -651,6 +656,9 @@ parentBenefitsIncome.error.required = Enter how much you will get in benefits th
 partnerBenefitsIncome.error.required = Enter how much your partner will get in benefits this year
 parentBenefitsIncome.error.invalid = Enter numbers from 1 to 9999.99 for how much you will get in benefits this year
 partnerBenefitsIncome.error.invalid = Enter numbers from 1 to 9999.99 for how much your partner will get in benefits this year
+partnerBenefitsIncome.error.moreThanTwoDecimal = Enter how much your partner will get in benefits this year in pounds and pence for example £1,000.00
+parentBenefitsIncome.error.moreThanTwoDecimal = Enter how much you will get in benefits this year in pounds and pence for example £1,000.00
+
 
 
 otherIncomeAmountCY.title = How much will you and your partner’s other income be this year?
@@ -665,6 +673,7 @@ yourOtherIncomeAmountCY.info = Your other income
 yourOtherIncomeAmountCY.checkYourAnswersLabel = How much will your other income be this year?
 parentOtherIncome.error.required = Enter how much your other income will be this year
 parentOtherIncome.error.invalid = Enter numbers from 1 to 99999.99 for how much your other income will be this year
+parentOtherIncome.error.moreThanTwoDecimal = Enter how much your other income will be this year in pounds and pence for example £10,000.00
 
 partnerOtherIncomeAmountCY.title = How much will your partner’s other income be this year?
 partnerOtherIncomeAmountCY.heading = How much will your partner’s other income be this year?
@@ -672,6 +681,7 @@ partnerOtherIncomeAmountCY.info = Partner’s other income
 partnerOtherIncomeAmountCY.checkYourAnswersLabel = How much will your partner other income be this year?
 partnerOtherIncome.error.required = Enter how much your partner’s other income will be this year
 partnerOtherIncome.error.invalid = Enter numbers from 1 to 99999.99 for how much your partner’s other income will be this year
+partnerOtherIncome.error.moreThanTwoDecimal = Enter how much your partner’s other income will be this year in pounds and pence for example £10,000.00
 
 employmentIncomeCY.title = How much will you and your partner get paid this year?
 employmentIncomeCY.heading = How much will you and your partner get paid this year?
@@ -818,6 +828,8 @@ expectedChildcareCosts.info.notYet = As you don’t have costs but think you wil
 expectedChildcareCosts.checkYourAnswersLabel = What are your expected childcare costs?
 expectedChildcareCosts.error.notCompleted = Enter your {0} childcare costs for {1}
 expectedChildcareCosts.error.invalid = Your expected {0} childcare costs for {1} must be a number from 1 to 9999.99
+expectedChildcareCosts.error.moreThanTwoDecimal = Your expected {0} childcare costs can only include pounds and pence for example £100.00
+
 
 statutoryPayType.maternity = Maternity
 statutoryPayType.paternity = Paternity

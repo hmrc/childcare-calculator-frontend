@@ -28,6 +28,7 @@ object ExpectedChildcareCostsForm extends FormErrorHelper {
         decimal(
           "expectedChildcareCosts.error.notCompleted",
           "expectedChildcareCosts.error.invalid",
+          "expectedChildcareCosts.error.moreThanTwoDecimal",
           messages(s"childcarePayFrequency.$frequency").toLowerCase,
           name
         )

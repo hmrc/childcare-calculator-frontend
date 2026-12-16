@@ -24,6 +24,7 @@ class ExpectedChildcareCostsFormSpec extends FormSpec {
 
   val missingErrorKey                  = "expectedChildcareCosts.error.notCompleted"
   val invalidValueErrorKey             = "expectedChildcareCosts.error.invalid"
+  val moreThanTwoDecimalErrorKey       = "expectedChildcareCosts.error.moreThanTwoDecimal"
   val firstName                        = "name"
   val frequency: ChildcarePayFrequency = ChildcarePayFrequency.Weekly
   given messages: MessagesImpl         = MessagesImpl(Lang("en"), inject[MessagesApi])
@@ -78,7 +79,7 @@ class ExpectedChildcareCostsFormSpec extends FormSpec {
     }
 
     "fail to bind a decimal with more than 2 decimal places" in {
-      val expectedError = error("value", invalidValueErrorKey, frequencyString, firstName)
+      val expectedError = error("value", moreThanTwoDecimalErrorKey, frequencyString, firstName)
       checkForError(form, Map("value" -> "10.888"), expectedError)
     }
 
