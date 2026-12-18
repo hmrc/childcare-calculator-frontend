@@ -32,7 +32,11 @@ class PartnerOtherIncomeAmountCYForm @Inject() (appConfig: FrontendAppConfig) ex
       missingErrorKey: String,
       invalidValueErrorKey: String
   ): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey = missingErrorKey, invalidValueErrorKey = invalidValueErrorKey).withRange(
+    DecimalFormatter(
+      missingErrorKey = missingErrorKey,
+      invalidValueErrorKey = invalidValueErrorKey,
+      "partnerOtherIncome.error.moreThanTwoDecimal"
+    ).withRange(
       minValue = appConfig.minIncome,
       maxValue = appConfig.maxIncome,
       tooLowErrorKey = invalidValueErrorKey,

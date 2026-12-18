@@ -28,11 +28,19 @@ object HowMuchBothPayPensionForm extends FormErrorHelper {
   def apply(): Form[HowMuchBothPayPension] = Form(
     mapping(
       "howMuchYouPayPension" ->
-        decimal("howMuchYouPayPension.error.required", howMuchYouPayInvalidKey)
+        decimal(
+          "howMuchYouPayPension.error.required",
+          howMuchYouPayInvalidKey,
+          "howMuchYouPayPension.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](1, howMuchYouPayInvalidKey))
           .verifying(maximumValue[BigDecimal](9999.99, howMuchYouPayInvalidKey)),
       "howMuchPartnerPayPension" ->
-        decimal("howMuchPartnerPayPension.error.required", howMuchPartnerPayInvalidKey)
+        decimal(
+          "howMuchPartnerPayPension.error.required",
+          howMuchPartnerPayInvalidKey,
+          "howMuchPartnerPayPension.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](1, howMuchPartnerPayInvalidKey))
           .verifying(maximumValue[BigDecimal](9999.99, howMuchPartnerPayInvalidKey))
     )(HowMuchBothPayPension.apply)(x => Some(Tuple.fromProductTyped(x)))

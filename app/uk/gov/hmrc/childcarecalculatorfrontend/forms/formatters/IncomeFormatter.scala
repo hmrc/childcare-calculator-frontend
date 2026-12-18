@@ -28,9 +28,14 @@ trait IncomeFormatter extends FormErrorHelper {
 
   val missingErrorKey: String
   val invalidValueErrorKey: String
+  val moreThanTwoDecimalErrorKey: String
 
-  protected def formatter(missingErrorKey: String, invalidValueErrorKey: String): Formatter[BigDecimal] =
-    DecimalFormatter(missingErrorKey, invalidValueErrorKey).withRange(
+  protected def formatter(
+      missingErrorKey: String,
+      invalidValueErrorKey: String,
+      moreThanTwoDecimalErrorKey: String
+  ): Formatter[BigDecimal] =
+    DecimalFormatter(missingErrorKey, invalidValueErrorKey, moreThanTwoDecimalErrorKey).withRange(
       minValue = minValue,
       maxValue = maxValue,
       tooLowErrorKey = invalidValueErrorKey,
@@ -39,8 +44,9 @@ trait IncomeFormatter extends FormErrorHelper {
 
   def apply(
       missingErrorKey: String = missingErrorKey,
-      invalidValueErrorKey: String = invalidValueErrorKey
+      invalidValueErrorKey: String = invalidValueErrorKey,
+      moreThanTwoDecimalErrorKey: String = moreThanTwoDecimalErrorKey
   ): Form[BigDecimal] =
-    Form(single("value" -> of(formatter(missingErrorKey, invalidValueErrorKey))))
+    Form(single("value" -> of(formatter(missingErrorKey, invalidValueErrorKey, moreThanTwoDecimalErrorKey))))
 
 }

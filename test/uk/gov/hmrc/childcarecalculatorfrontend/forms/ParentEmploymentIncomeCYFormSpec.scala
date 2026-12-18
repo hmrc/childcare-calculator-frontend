@@ -61,7 +61,7 @@ class ParentEmploymentIncomeCYFormSpec extends FormSpec {
     }
 
     "fail to bind if regex does not match" in {
-      val expectedError = error("value", parentEmploymentIncomeInvalidErrorKey)
+      val expectedError = error("value", parentEmploymentIncomeMoreThanTwoDecimalErrorKey)
       checkForError(parentEmpIncomeCYForm, Map("value" -> "1.0235"), expectedError)
 
     }

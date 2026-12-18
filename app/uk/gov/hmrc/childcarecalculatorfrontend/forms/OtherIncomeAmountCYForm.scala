@@ -35,11 +35,19 @@ class OtherIncomeAmountCYForm @Inject() (appConfig: FrontendAppConfig) extends F
   def apply(): Form[OtherIncomeAmountCY] = Form(
     mapping(
       "parentOtherIncome" ->
-        decimal("parentOtherIncome.error.required", parentIncomeInvalidKey)
+        decimal(
+          "parentOtherIncome.error.required",
+          parentIncomeInvalidKey,
+          "parentOtherIncome.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](minValue, parentIncomeInvalidKey))
           .verifying(maximumValue[BigDecimal](maxValue, parentIncomeInvalidKey)),
       "partnerOtherIncome" ->
-        decimal("partnerOtherIncome.error.required", partnerIncomeInvalidKey)
+        decimal(
+          "partnerOtherIncome.error.required",
+          partnerIncomeInvalidKey,
+          "partnerOtherIncome.error.moreThanTwoDecimal"
+        )
           .verifying(minimumValue[BigDecimal](minValue, partnerIncomeInvalidKey))
           .verifying(maximumValue[BigDecimal](maxValue, partnerIncomeInvalidKey))
     )(OtherIncomeAmountCY.apply)(x => Some(Tuple.fromProductTyped(x)))

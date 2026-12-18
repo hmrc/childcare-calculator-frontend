@@ -101,14 +101,17 @@ object ChildcareConstants {
   val whoGetsOtherIncomeCYErrorKey    = "whoGetsOtherIncomeCY.error.notCompleted"
   val employmentIncomeInvalidErrorKey = "employmentIncome.error.invalid"
 
-  val parentEmploymentIncomeBlankErrorKey                   = "parentEmploymentIncomeCY.error.blank"
-  val parentEmploymentIncomeInvalidErrorKey                 = "parentEmploymentIncomeCY.error.invalid"
-  val parentEmploymentIncomeInvalidMaxEarningsErrorKey      = "parentEmploymentIncomeCY.maxEarnings.error.invalid"
-  val parentEmploymentIncomeBothInvalidMaxEarningsErrorKey  = "parentEmploymentIncomeCY.both.maxEarnings.error.invalid"
+  val parentEmploymentIncomeBlankErrorKey                  = "parentEmploymentIncomeCY.error.blank"
+  val parentEmploymentIncomeInvalidErrorKey                = "parentEmploymentIncomeCY.error.invalid"
+  val parentEmploymentIncomeInvalidMaxEarningsErrorKey     = "parentEmploymentIncomeCY.maxEarnings.error.invalid"
+  val parentEmploymentIncomeBothInvalidMaxEarningsErrorKey = "parentEmploymentIncomeCY.both.maxEarnings.error.invalid"
+  val parentEmploymentIncomeMoreThanTwoDecimalErrorKey     = "parentEmploymentIncomeCY.error.moreThanTwoDecimal"
+
   val partnerEmploymentIncomeBlankErrorKey                  = "partnerEmploymentIncomeCY.error.blank"
   val partnerEmploymentIncomeInvalidErrorKey                = "partnerEmploymentIncomeCY.error.invalid"
   val partnerEmploymentIncomeInvalidMaxEarningsErrorKey     = "partnerEmploymentIncomeCY.maxEarnings.error.invalid"
   val partnerEmploymentIncomeBothInvalidMaxEarningsErrorKey = "partnerEmploymentIncomeCY.both.maxEarnings.error.invalid"
+  val partnerEmploymentIncomeMoreThanTwoDecimalErrorKey     = "partnerEmploymentIncomeCY.error.moreThanTwoDecimal"
 
   val youAnyTheseBenefitsCYErrorKey                        = "youAnyTheseBenefitsCY.error.notCompleted"
   val youAnyTheseBenefitsCYCarerAllowanceErrorKey          = "youAnyTheseBenefitsCY.error.carers.allowance"
@@ -131,10 +134,12 @@ object ChildcareConstants {
   val parentBenefitsIncomeInvalidErrorKey     = "parentBenefitsIncome.error.invalid"
   val partnerBenefitsIncomeInvalidErrorKey    = "partnerBenefitsIncome.error.invalid"
 
-  val parentOtherIncomeRequiredErrorKey  = "parentOtherIncome.error.required"
-  val parentOtherIncomeInvalidErrorKey   = "parentOtherIncome.error.invalid"
-  val partnerOtherIncomeRequiredErrorKey = "partnerOtherIncome.error.required"
-  val partnerOtherIncomeInvalidErrorKey  = "partnerOtherIncome.error.invalid"
+  val parentOtherIncomeRequiredErrorKey            = "parentOtherIncome.error.required"
+  val parentOtherIncomeInvalidErrorKey             = "parentOtherIncome.error.invalid"
+  val partnerOtherIncomeRequiredErrorKey           = "partnerOtherIncome.error.required"
+  val partnerOtherIncomeInvalidErrorKey            = "partnerOtherIncome.error.invalid"
+  val partnerOtherIncomeMoreThanTwoDecimalErrorKey = "partnerOtherIncome.error.moreThanTwoDecimal"
+  val parentOtherIncomeMoreThanTwoDecimalErrorKey  = "parentOtherIncome.error.moreThanTwoDecimal"
 
   val childcareCostsErrorKey        = "childcareCosts.error.notCompleted"
   val childcarePayFrequencyErrorKey = "childcarePayFrequency.error.notCompleted"
@@ -156,8 +161,9 @@ object ChildcareConstants {
   val whoGetsVouchersErrorKey                  = "whoGetsVouchers.error.notCompleted"
   val yourChildcareVoucherErrorKey             = "yourChildcareVouchers.error.notCompleted"
 
-  val youBenefitsIncomeCYInvalidErrorKey  = "youBenefitsIncomeCY.error.invalid"
-  val youBenefitsIncomeCYRequiredErrorKey = "youBenefitsIncomeCY.error.required"
+  val youBenefitsIncomeCYInvalidErrorKey            = "youBenefitsIncomeCY.error.invalid"
+  val youBenefitsIncomeCYRequiredErrorKey           = "youBenefitsIncomeCY.error.required"
+  val youBenefitsIncomeCYMoreThanTwoDecimalErrorKey = "youBenefitsIncomeCY.error.moreThanTwoDecimal"
 
   val surveyChildcareSupportErrorKey = "surveyChildcareSupport.error.notCompleted"
 
